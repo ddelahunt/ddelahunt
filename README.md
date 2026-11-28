@@ -1,9 +1,10 @@
-## Hi there 👋
+# Dorothy Delahunt
 
-<!--
-**ddelahunt/ddelahunt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Solutions Architect (Legal) at Thomson Reuters. I work on what it takes to make AI work inside legal practice: the workflow, the data layer, and the governance around both.
 
-Here are some ideas to get you started:
+Qualified in England & Wales, Ireland and New York.
+
+[LinkedIn](https://linkedin.com/in/dorothy-delahunt)
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
